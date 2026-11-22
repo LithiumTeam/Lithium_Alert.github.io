@@ -9,7 +9,7 @@ success_alert.addEventListener("click",()=>{
 });
 
 error_alert.addEventListener("click",()=>{
-	li.Alert({theme:"dark",title:'error',message:"there was a error",icon:"alert",type:"time",time:1000,color_icon:'red',position:"left"})
+	li.Alert({theme:"dark",title:'error',message:"there was a error",icon:"error",type:"time",time:1000,color_icon:'red',position:"left"})
 });
 
 success_alert_light.addEventListener("click",()=>{
@@ -17,6 +17,6 @@ success_alert_light.addEventListener("click",()=>{
 });
 
 error_alert_light.addEventListener("click",()=>{
-	li.Alert({theme:"light",title:'error',message:"there was a error",icon:"alert",type:"time",time:1000,color_icon:'red',position:"left"})
+	li.Alert({theme:"light",title:'error',message:"there was a error",icon:"error",type:"time",time:1000,color_icon:'red',position:"left"})
 });
 
